@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+joblib
+python-multipart
+pydantic-settings
+python-dotenv
+PyJWT[crypto]
+pwdlib[argon2]
+SQLAlchemy
+email-validator
