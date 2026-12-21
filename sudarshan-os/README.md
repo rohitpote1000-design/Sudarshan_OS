@@ -444,6 +444,3 @@ No open-source license has been specified yet. All rights are reserved unless an
 
 ---
 
-## 🙏 Acknowledgement
-
-Sudarshan OS is based on the open-source project [FactoryOS-v1](https://github.com/Sandip-722634/FactoryOS-v1) by Sandip-722634.
